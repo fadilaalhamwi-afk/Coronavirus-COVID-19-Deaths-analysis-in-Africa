@@ -1,0 +1,14 @@
+country,number of records during 2022,,,,item,change 
+Sudan ,366,,,,"Confirmed COVID-19 deaths (per 100,000)",changed decimal to 0
+Egypt,366,,,,Central estimate,changed decimal to 0
+Kenya,365,,,,Upper bound,changed decimal to 0
+South Africa ,365,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,here i begin to define things more by separating each country into a separate sheet .,,,,
+,,then i organised the column series id in each sheet ,,,,
+,,then ,,,,
+,,i started observing and discovering ,,,,
+,,i created a column to calculate the Confirmed-to-Excess Mortality Ratio .,,,,
