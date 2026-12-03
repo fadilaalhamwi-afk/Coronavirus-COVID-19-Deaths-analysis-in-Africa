@@ -2,11 +2,37 @@
 ## This work will analyse COVID-19 deaths in Sudan, Egypt, Kenya, and South Africa during 2022 using Excel to explore the publishable comparisions 
 ### to access the  original dataset file : https://ourworldindata.org/covid-deaths
 ### to access the original excel file : https://github.com/fadilaalhamwi-afk/Coronavirus-COVID-19-Deaths-analysis-in-Africa/commit/2b387f1a80da017dadd912a850de08bf6a163da8 
----
+--- 
 ## Objectives
 
 ### Overview and problem
-the editor wants an advice: Which comparisons should we publish, 
+
+Propose an advice to the edittor : Which comparisons should we publish, 
 and what should readers know when interpreting them
+
+### Dataset overview :
+#### table columns: 
+Entity
+Code
+Day
+Central estimate
+Lower bound, 95% uncertainty interval
+Upper bound
+Confirmed COVID-19 deaths (per 100,000)
+Raw id
+
+### Data organisation and preparation
+#### The original dataset was first downloaded in CSV format and saved locally on the device. A project folder was then created to organise the files. Within this folder, a Raw Data folder was created to preserve the original dataset. The original CSV file was uploaded to this folder, and a separate copy was converted into Excel format and saved alongside it.
+
+#### A separate Working Files folder was created to store the working versions of the Excel workbook and document the preparation process. The initial Excel copy was saved as version v0.1. Subsequent edits were made to working copies rather than to the original dataset, with updated versions saved sequentially as v0.2 and v0.3.
+
+#### The Excel workbook was organised into several worksheets:
+##### README: Documents the workbook structure and the data preparation process.
+##### Raw Data: Preserves the original dataset in its original structure.
+##### Working Data: Contains a working copy of the raw dataset for data preparation and analysis.
+##### Country-specific worksheets: Separate worksheets were created for each of the four selected countries by extracting their records from the Working Data sheet.
+#### This structure was adopted to preserve the original data, maintain a clear record of changes, and keep the country-specific data organised for comparison and analysis.
+
 ### Findings 
+
 ### Recommendations 
