@@ -34,5 +34,12 @@ Raw id
 #### This structure was adopted to preserve the original data, maintain a clear record of changes, and keep the country-specific data organised for comparison and analysis.
 
 ### Findings 
+#### Average of confirmed Covid19 deaths per 100000 in 2022
+|Country   |Average deaths
+|---       |           ---
+|Egypt     |22
+|Sudan     |10
+|Kenya     |10
+|South Africa |120
 
 ### Recommendations 
