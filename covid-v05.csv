@@ -1,0 +1,15 @@
+,,,,,,,,,South Africa ,,,,
+country,number of records during 2022,total confirmed covid19 deaths ,missing central estimate ,,item,change ,,,Indicator,First available date in 2022,,Last available date in 2022,
+Sudan ,366,3489,313,,"Confirmed COVID-19 deaths (per 100,000)",changed decimal to 0,,,Central estimate,1/3/2022,402,12/26/2022,456
+Egypt,366,7900,313,,Central estimate,changed decimal to 0,,,Confirmed COVID-19 deaths,1/1/2022,146,12/31/2022,164
+Kenya,365,541,313,,Upper bound,changed decimal to 0,,,,,,,
+South Africa ,365,58808,313,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,here i begin to define things more by separating each country into a separate sheet .,,,,,,,,,,,
+,,then i organised the column series id in each sheet ,,,,,,,,,,,
+,,then ,,,,,,,,,,,
+,,i started observing and discovering ,,,,,,,,,,,
+,,i created a column to calculate the Confirmed-to-Excess Mortality Ratio .,,,,,,,,,,,
