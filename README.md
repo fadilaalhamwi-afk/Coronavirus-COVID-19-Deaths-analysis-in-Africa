@@ -42,4 +42,7 @@ Raw id
 |Kenya     |10
 |South Africa |120
 
+[Quick comparasion](<img width="691" height="452" alt="image" src="https://github.com/user-attachments/assets/a972ba85-1f77-4c1a-a86a-d28741d39980" />)
+
+
 ### Recommendations 
