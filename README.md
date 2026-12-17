@@ -34,7 +34,7 @@ Raw id
 #### This structure was adopted to preserve the original data, maintain a clear record of changes, and keep the country-specific data organised for comparison and analysis.
 
  ### Grounding difinitions :
- #### Estimated excess mortality : the difference between the deaths that actually occured and the deaths that projected/expected to occur without covid19 pandemic
+ #### - Estimated excess mortality : the difference between the deaths that actually occured and the deaths that projected/expected to occur without covid19 pandemic
  e.g.
  
  - expected deaths: 800
@@ -43,7 +43,14 @@ Raw id
    ##### Excess Mortality is 200 , which shows that the occured/ confirmed deaths are more than expected
    but does not nessissarily confirm that all the 200 died of corona , there could be some indiredct factors , or reasons
  
+#### - Annual increase : the count of deaths that increased between the first and the end of the year . 
 
+e.g. 
+
+- deaths on 31/12/2021 : 100
+- deaths on 31/12/2022 : 150
+- Annual increase : 50
+  ##### So the increase is 50 per 100.000 during 2022 
  
 ### Findings 
 #### Average of confirmed Covid19 deaths per 100000 in 2022
@@ -56,6 +63,15 @@ Raw id
 
 ##### the recorded confirmed deaths of covid19 was daily , but accumulative . so the best measure for comparing the values between countries is to calculate the averages 
 
+#### the annual increase of confirmed Covid 19 deaths in 2022 in the four countries 
 
+|Country   |Annual increase 
+|---       |           ---
+|Egypt     |3
+|Sudan     |3
+|Kenya     |0
+|South Africa |18
+
+##### interstingly Kenya had no deaths in 2022 comparing to other countries 
 
 ### Recommendations 
