@@ -33,6 +33,18 @@ Raw id
 ##### Country-specific worksheets: Separate worksheets were created for each of the four selected countries by extracting their records from the Working Data sheet.
 #### This structure was adopted to preserve the original data, maintain a clear record of changes, and keep the country-specific data organised for comparison and analysis.
 
+ ### Grounding difinitions :
+ #### Estimated excess mortality : the difference between the deaths that actually occured and the deaths that projected/expected to occur without covid19 pandemic
+ e.g.
+ 
+ - expected deaths: 800
+ - deaths occured : 1000
+ - diffrence : 200
+   ##### Excess Mortality is 200 , which shows that the occured/ confirmed deaths are more than expected
+   but does not nessissarily confirm that all the 200 died of corona , there could be some indiredct factors , or reasons
+ 
+
+ 
 ### Findings 
 #### Average of confirmed Covid19 deaths per 100000 in 2022
 |Country   |Average deaths
@@ -42,7 +54,6 @@ Raw id
 |Kenya     |10
 |South Africa |120
 
-[Quick comparasion](<img width="691" height="452" alt="image" src="https://github.com/user-attachments/assets/a6910792-3211-4ef5-abc8-46b5ce26d657" />)
 
 
 
