@@ -54,7 +54,7 @@ Raw id
 |Kenya     |10
 |South Africa |120
 
-
+##### the recorded confirmed deaths of covid19 was daily , but accumulative . so the best measure for comparing the values between countries is to calculate the averages 
 
 
 
