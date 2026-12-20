@@ -96,6 +96,6 @@ Comparisons should be interpreted cautiously because the two indicators have dif
 #### 1 when showing the confirmed covid19 deaths data , it should be accombined with the excess mortality to better  understand the data 
 #### 2 improve the documentation/reporting  of the deaths with the deaths reasons for more reliable comparision 
 #### 3 investigate the diffrences between the confirmed deaths reported and the estimated mortality .
-#### 4 
+
 
 
