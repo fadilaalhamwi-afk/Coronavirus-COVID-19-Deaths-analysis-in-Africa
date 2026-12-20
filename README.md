@@ -91,7 +91,7 @@ Comparisons should be interpreted cautiously because the two indicators have dif
 <img width="1028" height="63" alt="image" src="https://github.com/user-attachments/assets/3fee31e2-b514-4ba3-bea8-6d32742e93de" />
 ](https://github.com/fadilaalhamwi-afk/Coronavirus-COVID-19-Deaths-analysis-in-Africa/blob/main/Estimated%20Cumulative%20Excess%20Mortality%20per%20100%2C000%20Population%20(26%20December%202022).png)
 
-
+[Reported COVID-19 Deaths per 100,000 Population (2021–2022)](
 ### Recommendations 
 #### 1 when showing the confirmed covid19 deaths data , it should be accombined with the excess mortality to better  understand the data 
 #### 2 improve the documentation/reporting  of the deaths with the deaths reasons for more reliable comparision 
