@@ -1,0 +1,5 @@
+Country,Lower bound,Central estimate,Upper bound,Country2,Central estimate3,Negative error,Positive error
+Sudan,125,271,432,Sudan,271,146,161
+Egypt,306,307,307,Egypt,307,1,0
+Kenya,46,215,340,Kenya,215,169,125
+South Africa,456,456,456,South Africa,456,0,0
