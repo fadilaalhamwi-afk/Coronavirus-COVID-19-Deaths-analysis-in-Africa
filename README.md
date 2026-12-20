@@ -74,4 +74,25 @@ e.g.
 
 ##### interstingly Kenya had no deaths in 2022 comparing to other countries 
 
+#### Key Findings and Interpretation
+
+Reported cumulative COVID-19 deaths per 100,000 population increased between 31 December 2021 and 31 December 2022 in Sudan (+3), Egypt (+3), and South Africa (+18), while Kenya showed no change.
+
+The central estimates of cumulative excess mortality increased between the first and last available observations in 2022 in all four countries: Kenya (+82), Sudan (+64), South Africa (+54), and Egypt (+42). These changes were calculated from observations dated 3 January and 26 December 2022, rather than from two calendar year-end values.
+
+The two indicators show different patterns. For example, Kenya recorded no change in its reported cumulative COVID-19 death rate, while its excess mortality central estimate increased by 82 per 100,000 between the available observations.
+
+These indicators measure different aspects of mortality. Reported COVID-19 deaths refer to officially recorded deaths attributed to COVID-19, whereas excess mortality estimates measure deaths above the expected level and may reflect direct and indirect pandemic effects, as well as other contributing factors.
+
+Comparisons should be interpreted cautiously because the two indicators have different observation schedules, and excess mortality estimates are subject to model uncertainty.
+
+### visualisations 
+
+
 ### Recommendations 
+#### 1 when showing the confirmed covid19 deaths data , it should be accombined with the excess mortality to better  understand the data 
+#### 2 improve the documentation/reporting  of the deaths with the deaths reasons for more reliable comparision 
+#### 3 investigate the diffrences between the confirmed deaths reported and the estimated mortality .
+#### 4 
+
+
