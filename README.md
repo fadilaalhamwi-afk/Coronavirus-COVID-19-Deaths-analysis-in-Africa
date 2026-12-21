@@ -16,7 +16,7 @@ Propose an advice to the edittor : Which comparisons should we publish,
 and what should readers know when interpreting them
 
 ### Dataset overview :
-#### table columns: 
+#### raw table columns: 
 Entity
 Code
 Day
@@ -25,21 +25,28 @@ Lower bound, 95% uncertainty interval
 Upper bound
 Confirmed COVID-19 deaths (per 100,000)
 Raw id
-
+_____________________________________________________________________________________________________________
 ### Data organisation and preparation
 #### The original dataset was first downloaded in CSV format and saved locally on the device. A project folder was then created to organise the files. Within this folder, a Raw Data folder was created to preserve the original dataset. The original CSV file was uploaded to this folder, and a separate copy was converted into Excel format and saved alongside it.
 
 #### A separate Working Files folder was created to store the working versions of the Excel workbook and document the preparation process. The initial Excel copy was saved as version v0.1. Subsequent edits were made to working copies rather than to the original dataset, with updated versions saved sequentially as v0.2 and v0.3 - v0.8
 
-#### The Excel workbook was organised into several worksheets:
-##### README: Documents the workbook structure and the data preparation process.
-##### Raw Data: Preserves the original dataset in its original structure.
-##### Working Data: Contains a working copy of the raw dataset for data preparation and analysis.
-##### Country-specific worksheets: Separate worksheets were created for each of the four selected countries by extracting their records from the Working Data sheet.
-#### This structure was adopted to preserve the original data, maintain a clear record of changes, and keep the country-specific data organised for comparison and analysis.
+#### _The Excel workbook was organised into several worksheets_:
+##### 00 README: Documents the workbook structure and the data preparation process.
+##### 01 Raw Data: Preserves the original dataset in its original structure.
+##### 02 Working : Contains a working copy of the raw dataset for data preparation and analysis.
+##### 03 Data 2022 
+##### 04 Pivot 01
+##### 05 Pivot 02 CE 
+##### 06 CLeaning log 
+##### 07 Comparision Summary 
+##### 08 Confirmed deaths chart data 
+##### 09 Excess Mortality chart data 
 
+#### This structure was adopted to preserve the original data, maintain a clear record of changes, and keep the country-specific data organised for comparison and analysis.
+___________________________________________________________________________________________________
  ### Grounding difinitions :
- #### - Estimated excess mortality : the difference between the deaths that actually occured and the deaths that projected/expected to occur without covid19 pandemic
+ #### - _Estimated excess mortality_ : the difference between the deaths that actually occured and the deaths that projected/expected to occur without covid19 pandemic
  e.g.
  
  - expected deaths: 800
@@ -48,7 +55,7 @@ Raw id
    ##### Excess Mortality is *200* , which shows that the occured/ confirmed deaths are more than expected
    but does not nessissarily confirm that all the 200 died of corona , there could be some indiredct factors , or reasons
  
-#### - Annual increase : the count of deaths that increased between the first and the end of the year . 
+#### - _Annual increase_ : the count of deaths that increased between the first and the end of the year . 
 
 e.g. 
 
@@ -56,7 +63,7 @@ e.g.
 - deaths on 31/12/2022 : 150
 - Annual increase : 50
   ##### So the increase is 50 per 100.000 during 2022 
- 
+ __________________________________________________________________________________________________
 ### Findings 
 #### Average of confirmed Covid19 deaths per 100000 in 2022
 |Country   |Average deaths
@@ -78,14 +85,10 @@ e.g.
 |South Africa |18
 
 ##### interstingly Kenya showed no change in its cumulative reported COVID-19 death rate between the two year-end observations.
-#### Key Findings and Interpretation
 
 Reported cumulative COVID-19 deaths per 100,000 population increased between 31 December 2021 and 31 December 2022 in Sudan (+3), Egypt (+3), and South Africa (+18), while Kenya showed no change.
-
 The central estimates of cumulative excess mortality increased between the first and last available observations in 2022 in all four countries: Kenya (+82), Sudan (+64), South Africa (+54), and Egypt (+42). These changes were calculated from observations dated 3 January and 26 December 2022, rather than from two calendar year-end values.
-
 The two indicators show different patterns. For example, Kenya recorded no change in its reported cumulative COVID-19 death rate, while its excess mortality central estimate increased by 82 per 100,000 between the available observations.
-
 These indicators measure different aspects of mortality. Reported COVID-19 deaths refer to officially recorded deaths attributed to COVID-19, whereas excess mortality estimates measure deaths above the expected level and may reflect direct and indirect pandemic effects, as well as other contributing factors.
 
 Comparisons should be interpreted cautiously because the two indicators have different observation schedules, and excess mortality estimates are subject to model uncertainty.
