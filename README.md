@@ -4,7 +4,12 @@
 ### to access the original excel file : [here](https://github.com/fadilaalhamwi-afk/Coronavirus-COVID-19-Deaths-analysis-in-Africa/commit/2b387f1a80da017dadd912a850de08bf6a163da8) 
 --- 
 ## Objectives
-
+#### - Compare cumulative reported COVID-19 death rates across the four countries.
+#### - Examine changes in reported COVID-19 mortality between the end of 2021 and the end of 2022.
+#### - Compare available estimated excess mortality values and their uncertainty intervals.
+#### - Identify differences between reported COVID-19 mortality and estimated excess mortality.
+#### - Provide recommendations on how these indicators should be presented and interpreted.
+  
 ### Overview and problem
 
 Propose an advice to the edittor : Which comparisons should we publish, 
@@ -40,7 +45,7 @@ Raw id
  - expected deaths: 800
  - deaths occured : 1000
  - diffrence : 200
-   ##### Excess Mortality is 200 , which shows that the occured/ confirmed deaths are more than expected
+   ##### Excess Mortality is *200* , which shows that the occured/ confirmed deaths are more than expected
    but does not nessissarily confirm that all the 200 died of corona , there could be some indiredct factors , or reasons
  
 #### - Annual increase : the count of deaths that increased between the first and the end of the year . 
