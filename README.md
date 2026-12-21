@@ -104,5 +104,11 @@ Comparisons should be interpreted cautiously because the two indicators have dif
 #### 2 improve the documentation/reporting  of the deaths with the deaths reasons for more reliable comparision 
 #### 3 investigate the diffrences between the confirmed deaths reported and the estimated mortality .
 
+### Data lomitation
 
+*Reported COVID-19 death rates are cumulative, so daily values should not be summed to calculate annual deaths.
+Excess mortality estimates are available only on selected dates, unlike the daily reported COVID-19 death series.
+No excess mortality estimate was available for 31 December 2021 in the analysed data; therefore, the excess mortality changes represent differences between the first and last available observations in 2022.
+Excess mortality estimates are model-based and subject to uncertainty.
+Excess mortality should not be interpreted as deaths directly caused by COVID-19 alone.*
 
