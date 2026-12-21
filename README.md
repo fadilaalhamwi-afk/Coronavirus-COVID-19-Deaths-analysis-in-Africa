@@ -29,7 +29,7 @@ Raw id
 ### Data organisation and preparation
 #### The original dataset was first downloaded in CSV format and saved locally on the device. A project folder was then created to organise the files. Within this folder, a Raw Data folder was created to preserve the original dataset. The original CSV file was uploaded to this folder, and a separate copy was converted into Excel format and saved alongside it.
 
-#### A separate Working Files folder was created to store the working versions of the Excel workbook and document the preparation process. The initial Excel copy was saved as version v0.1. Subsequent edits were made to working copies rather than to the original dataset, with updated versions saved sequentially as v0.2 and v0.3.
+#### A separate Working Files folder was created to store the working versions of the Excel workbook and document the preparation process. The initial Excel copy was saved as version v0.1. Subsequent edits were made to working copies rather than to the original dataset, with updated versions saved sequentially as v0.2 and v0.3 - v0.8
 
 #### The Excel workbook was organised into several worksheets:
 ##### README: Documents the workbook structure and the data preparation process.
@@ -77,8 +77,7 @@ e.g.
 |Kenya     |0
 |South Africa |18
 
-##### interstingly Kenya had no deaths in 2022 comparing to other countries 
-
+##### interstingly Kenya showed no change in its cumulative reported COVID-19 death rate between the two year-end observations.
 #### Key Findings and Interpretation
 
 Reported cumulative COVID-19 deaths per 100,000 population increased between 31 December 2021 and 31 December 2022 in Sudan (+3), Egypt (+3), and South Africa (+18), while Kenya showed no change.
